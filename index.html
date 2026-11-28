@@ -7,19 +7,38 @@
     <script src="js/main.js"></script>
     <link rel="stylesheet" href="css/style.css">
 
-
     <title></title>
   </head>
   <body>
-  <div class="container">
-    <select id="select-menu">
-      <option>Select a race</option>
-      <option>70k</option>
-      <option>80k</option>
-      <option>90k</option>
-      <option>100k</option>
-    </select>
-    <div id="feedback-message">
+
+      <div id="cart-container">
+        Ghc 0
+      </div>
+      <div id="user-data">
+        <form>
+        <br/>
+        <label>Name</label>
+        <input type="text"></input>
+        <br/>
+        <label>Email</label>
+        <input type="text"></input>
+        <br/>
+        <label>Contact:</label>
+        <input type="text"></input>
+        <br/>
+        <label>Newsletter?</lable>
+          <input id="newsletter-checkbox" type="checkbox"></label>
+          <br/>
+          <select id="newsletter-frequency">
+            <option>-</option>
+            <option selected>Weekly</option>
+            <option>Monthly</option>
+          </select>
+          <br/>
+          <button id="submit-cart">Submit</button>
+        </form>
+      </div>
+      <div id="container">
   </div>
 
   </body>
